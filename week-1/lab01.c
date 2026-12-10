@@ -59,11 +59,11 @@
 #include <stdio.h>
 int main()
 {
-  int amount = 19;
+  int amount = 50;
   int fifty = amount / 50;
   int twenty = (amount - (50 * fifty)) / 20;
   int five = (amount - ((50 * fifty) + (20 * twenty))) / 5;
   int one = (amount -((50 * fifty) + (20 * twenty) + (5 * five)));
-  printf("1: %d\n5: %d\n20: %d\n50: %d", one, five, twenty, fifty);
+  printf("1: %d\n5: %d\n20: %d\n50: %d\n", one, five, twenty, fifty);
   return 0;
 }
